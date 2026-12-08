@@ -15021,5 +15021,46 @@
   ],
   "adicionado": "2026-12-06",
   "colecao": "chat"
+},
+{
+  "id": "cold-skin-2017",
+  "pt": "A Pele Fria (Isolados)",
+  "orig": "Cold Skin",
+  "ano": 2017,
+  "tipo": "Filme",
+  "poster": "",
+  "sin": "Um meteorologista chega a uma ilha remota onde criaturas marinhas emergem à noite e atacam um farol.",
+  "jw": "https://www.justwatch.com/br/filme/a-pele-fria",
+  "of": [
+    [
+      "Apple TV Store",
+      "Aluguel",
+      "R$ 7,90",
+      "https://tv.apple.com/br/movie/a-pele-fria/umc.cmc.34ie1s54vgcou3ubmpg94rxlh"
+    ],
+    [
+      "Apple TV Store",
+      "Compra",
+      "R$ 9,90",
+      "https://tv.apple.com/br/movie/a-pele-fria/umc.cmc.34ie1s54vgcou3ubmpg94rxlh"
+    ]
+  ],
+  "nota": "Catálogo consultado em 08/12/2026. Áudio em português. 1h46min. A16.",
+  "rt": 50,
+  "rt_aud": null,
+  "rt_url": "https://www.rottentomatoes.com/m/cold_skin",
+  "imdb": 6,
+  "imdb_url": "",
+  "yt": "",
+  "yt_label": "",
+  "ig": "https://www.instagram.com/reel/DgpzthtRjoU/",
+  "origem": "chat",
+  "gen": [
+    "Terror",
+    "Fantasia",
+    "Suspense"
+  ],
+  "adicionado": "2026-12-08",
+  "colecao": "chat"
 }
 ]
