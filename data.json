@@ -15093,4 +15093,66 @@
   "adicionado": "2026-12-10",
   "colecao": "chat"
 }
+,
+{
+  "id": "lunar-2009",
+  "pt": "Lunar",
+  "orig": "Moon",
+  "ano": 2009,
+  "tipo": "Filme",
+  "poster": "https://images.justwatch.com/poster/324720966/s166/lunar.jpg",
+  "sin": "No fim de uma missão de três anos em uma mina na Lua, o astronauta Sam Bell, acompanhado apenas pela inteligência artificial GERTY, sofre um acidente e começa a desconfiar da verdadeira natureza de seu trabalho.",
+  "jw": "https://www.justwatch.com/br/filme/lunar",
+  "jwl": null,
+  "of": [
+    [
+      "Sony One Amazon Channel",
+      "Assinatura",
+      "",
+      "https://www.primevideo.com/-/pt/detail/0OJUE0V8BDW3KHTJ9C3X9QZ9TZ?tr=br"
+    ],
+    [
+      "Prime Video (loja)",
+      "Aluguel",
+      "R$ 9,90",
+      "https://www.primevideo.com/-/pt/detail/0OJUE0V8BDW3KHTJ9C3X9QZ9TZ?tr=br"
+    ],
+    [
+      "Prime Video (loja)",
+      "Compra",
+      "R$ 24,90",
+      "https://www.primevideo.com/-/pt/detail/0OJUE0V8BDW3KHTJ9C3X9QZ9TZ?tr=br"
+    ],
+    [
+      "Apple TV Store",
+      "Aluguel",
+      "R$ 11,90",
+      "https://tv.apple.com/br/movie/lunar/umc.cmc.kn4jms59nt6y439vqjwgom31"
+    ],
+    [
+      "Apple TV Store",
+      "Compra",
+      "R$ 24,90",
+      "https://tv.apple.com/br/movie/lunar/umc.cmc.kn4jms59nt6y439vqjwgom31"
+    ]
+  ],
+  "nota": "Dirigido por Duncan Jones, com Sam Rockwell. 1h37min. Classificação 12 anos. No JustWatch, aparece como Moon - O Outro Lado da Lua. Catálogo brasileiro consultado em 11/12/2026; preços sujeitos a alteração.",
+  "rt": 90,
+  "rt_aud": 89,
+  "rt_url": "https://www.rottentomatoes.com/m/moon",
+  "imdb": 7.8,
+  "imdb_url": "https://www.imdb.com/title/tt1182345/",
+  "yt": "WWoDBcSW4_c",
+  "yt_label": "Trailer oficial (Sony Pictures Classics, inglês)",
+  "ig": "https://www.instagram.com/reel/Dg0E0k-AEH9/",
+  "origem": "chat",
+  "gen": [
+    "Ficção Científica",
+    "Drama",
+    "Suspense",
+    "Mistério"
+  ],
+  "adicionado": "2026-12-11",
+  "colecao": "chat"
+}
 ]
