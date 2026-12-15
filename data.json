@@ -15223,5 +15223,59 @@
   ],
   "adicionado": "2026-12-12",
   "colecao": "chat"
+},
+{
+  "id": "o-sobrevivente-2025",
+  "pt": "O Sobrevivente",
+  "orig": "The Running Man",
+  "ano": 2025,
+  "tipo": "Filme",
+  "poster": "https://images.justwatch.com/poster/340072974/s718/the-running-man.jpg",
+  "sin": "Para conseguir dinheiro e ajudar a filha doente, Ben Richards aceita participar de um programa de televisão mortal. Ele precisa sobreviver durante 30 dias enquanto é perseguido por caçadores profissionais e acompanhado pelo público.",
+  "jw": "https://www.justwatch.com/br/filme/the-running-man",
+  "jwl": null,
+  "of": [
+    [
+      "Apple TV Store",
+      "Aluguel",
+      "R$ 11,90",
+      "https://tv.apple.com/br/movie/o-sobrevivente/umc.cmc.3evflja0z8alyj74zwzokopiw"
+    ],
+    [
+      "Prime Video (loja)",
+      "Aluguel",
+      "R$ 11,90",
+      "https://www.primevideo.com/-/pt/detail/0N0UIDC97RNB00NAZRMYK66CO1/?tr=br"
+    ],
+    [
+      "Apple TV Store",
+      "Compra",
+      "R$ 37,90",
+      "https://tv.apple.com/br/movie/o-sobrevivente/umc.cmc.3evflja0z8alyj74zwzokopiw"
+    ],
+    [
+      "Prime Video (loja)",
+      "Compra",
+      "R$ 37,90",
+      "https://www.primevideo.com/-/pt/detail/0N0UIDC97RNB00NAZRMYK66CO1/?tr=br"
+    ]
+  ],
+  "nota": "Dirigido por Edgar Wright, com Glen Powell, Josh Brolin e Colman Domingo. 2h13min. Classificação 18 anos. Adaptação do livro O Concorrente, de Stephen King. Catálogo brasileiro consultado em 15/12/2026 (JustWatch, última atualização em 14/12); preços sujeitos a alteração. Sem assinatura convencional indicada.",
+  "rt": 61,
+  "rt_aud": 77,
+  "rt_url": "https://www.rottentomatoes.com/m/the_running_man_2025",
+  "imdb": 6.3,
+  "imdb_url": "https://www.imdb.com/title/tt14107334/",
+  "yt": "KD18ddeFuyM",
+  "yt_label": "Trailer oficial (Paramount Pictures, inglês)",
+  "ig": "https://www.instagram.com/reel/Dg8e8c8y1Yj/",
+  "origem": "chat",
+  "gen": [
+    "Ação",
+    "Suspense",
+    "Ficção Científica"
+  ],
+  "adicionado": "2026-12-15",
+  "colecao": "chat"
 }
 ]
