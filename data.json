@@ -15278,4 +15278,48 @@
   "adicionado": "2026-12-15",
   "colecao": "chat"
 }
+,
+{
+  "id": "em-nome-de-outro-2026",
+  "pt": "Em Nome de Outro",
+  "orig": "En nombre de otro (Proxies)",
+  "ano": 2026,
+  "tipo": "Filme",
+  "poster": "https://images.justwatch.com/poster/359186134/s332/proxies.jpg",
+  "sin": "Na véspera de Natal, um homem chega a uma delegacia para confessar assassinatos. Sua história põe em dúvida um caso considerado encerrado e revela indícios de um plano muito maior.",
+  "jw": "https://www.justwatch.com/br/filme/proxies",
+  "jwl": null,
+  "of": [
+    [
+      "Netflix",
+      "Assinatura",
+      "",
+      "https://www.netflix.com/br/title/82061938"
+    ],
+    [
+      "Netflix Standard with Ads",
+      "Assinatura",
+      "",
+      "https://www.netflix.com/br/title/82061938"
+    ]
+  ],
+  "nota": "Suspense espanhol dirigido por Oriol Paulo, com Eduard Fernández, Mario Casas e Blanca Suárez. 2h06min. Classificação 14 anos. Estreia em 11/12/2026. Áudio e legendas em português. Catálogo consultado em 15/12/2026.",
+  "rt": null,
+  "rt_aud": null,
+  "rt_url": "https://www.rottentomatoes.com/search?search=Proxies",
+  "imdb": 7.6,
+  "imdb_url": "https://www.imdb.com/title/tt38973703/",
+  "yt": "9DGfzIShusc",
+  "yt_label": "Trailer oficial (Netflix Latinoamérica, espanhol)",
+  "ig": "https://www.instagram.com/reel/Dg5wh3qyu7o/",
+  "origem": "chat",
+  "gen": [
+    "Crime",
+    "Mistério",
+    "Suspense",
+    "Drama"
+  ],
+  "adicionado": "2026-12-15",
+  "colecao": "chat"
+}
 ]
