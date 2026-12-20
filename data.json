@@ -16174,5 +16174,60 @@
     ],
     "adicionado": "2026-12-20",
     "colecao": "chat"
+  },
+  {
+    "id": "destino-especial-2016",
+    "pt": "Destino Especial",
+    "orig": "Midnight Special",
+    "ano": 2016,
+    "tipo": "Filme",
+    "poster": "https://br.web.img3.acsta.net/c_310_420/pictures/15/11/18/11/40/371568.jpg",
+    "sin": "Alton, um garoto de oito anos com poderes especiais que o impedem de sair à luz do dia, foi criado num rancho de religiosos extremistas que o veem como um salvador. O pai, Roy, foge com ele e com o amigo Lucas, enquanto a seita, a polícia e o governo federal passam a caçar o menino.",
+    "jw": "https://br.justwatch.com/br/filme/destino-especial",
+    "jwl": null,
+    "of": [
+      [
+        "Netflix",
+        "Assinatura",
+        "",
+        "https://br.justwatch.com/br/filme/destino-especial"
+      ],
+      [
+        "Netflix Standard with Ads",
+        "Assinatura",
+        "",
+        "https://br.justwatch.com/br/filme/destino-especial"
+      ],
+      [
+        "Amazon Video",
+        "Aluguel",
+        "R$ 11,90",
+        "https://www.adorocinema.com/filmes/filme-221391/vod/"
+      ],
+      [
+        "Amazon Video",
+        "Compra",
+        "R$ 19,90",
+        "https://www.adorocinema.com/filmes/filme-221391/vod/"
+      ]
+    ],
+    "nota": "Ficção científica dirigida por Jeff Nichols, com Michael Shannon, Joel Edgerton, Kirsten Dunst e Adam Driver. 1h51min. Ofertas no Brasil conferidas no JustWatch em 20/12/2026.",
+    "rt": 84,
+    "rt_aud": 67,
+    "rt_url": "https://www.rottentomatoes.com/m/midnight_special_2015",
+    "imdb": 6.6,
+    "imdb_url": "https://www.imdb.com/title/tt2649554/",
+    "yt": "_O754EYVBhE",
+    "yt_label": "Trailer oficial",
+    "ig": "https://www.instagram.com/reel/DhIwKs2P1hk/",
+    "origem": "chat",
+    "gen": [
+      "Ficção Científica",
+      "Drama",
+      "Aventura",
+      "Suspense"
+    ],
+    "adicionado": "2026-12-20",
+    "colecao": "chat"
   }
 ]
