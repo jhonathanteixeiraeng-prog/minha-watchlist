@@ -16636,5 +16636,65 @@
     "origem": "chat",
     "adicionado": "2026-12-22",
     "colecao": "chat"
+  },
+  {
+    "id": "marshall-igualdade-e-justica-2017",
+    "pt": "Marshall: Igualdade e Justiça",
+    "orig": "Marshall",
+    "ano": 2017,
+    "tipo": "Filme",
+    "poster": "https://image.tmdb.org/t/p/w342/2KfdXsXTCbMie0wB1mSmIX60C2F.jpg",
+    "sin": "Em 1940, Thurgood Marshall, jovem advogado da NAACP que um dia se tornaria o primeiro juiz negro da Suprema Corte dos EUA, viaja a Connecticut para defender Joseph Spell, motorista negro acusado de atacar sua patroa, uma socialite branca. Impedido de falar no tribunal por uma corte segregacionista, ele forma parceria com o jovem advogado judeu Samuel Friedman para montar a defesa.",
+    "jw": "https://www.justwatch.com/br/filme/marshall",
+    "jwl": null,
+    "of": [
+      [
+        "Sony One Amazon Channel",
+        "Assinatura",
+        "",
+        "https://www.justwatch.com/br/filme/marshall"
+      ],
+      [
+        "Amazon Video",
+        "Aluguel",
+        "R$ 11,90",
+        "https://www.justwatch.com/br/filme/marshall"
+      ],
+      [
+        "Amazon Video",
+        "Compra",
+        "R$ 24,90",
+        "https://www.justwatch.com/br/filme/marshall"
+      ],
+      [
+        "Apple TV Store",
+        "Aluguel",
+        "",
+        "https://www.justwatch.com/br/filme/marshall"
+      ],
+      [
+        "Apple TV Store",
+        "Compra",
+        "",
+        "https://www.justwatch.com/br/filme/marshall"
+      ]
+    ],
+    "nota": "Drama jurídico biográfico de Reginald Hudlin com Chadwick Boseman, Josh Gad e Sterling K. Brown. 1h58min. O reel dizia grátis no YouTube, mas isso é do catálogo dos EUA — no Brasil não há opção gratuita confirmada (conferência de 22/12/2026).",
+    "rt": 80,
+    "rt_aud": 84,
+    "rt_url": "https://www.rottentomatoes.com/m/marshall",
+    "imdb": 7.3,
+    "imdb_url": "https://www.imdb.com/title/tt5301662/",
+    "yt": "HYg5JYC6_8c",
+    "yt_label": "Trailer oficial",
+    "ig": "https://www.instagram.com/reel/DfzTxO2JSVb/",
+    "origem": "chat",
+    "gen": [
+      "Drama",
+      "Biografia",
+      "Jurídico"
+    ],
+    "adicionado": "2026-12-22",
+    "colecao": "chat"
   }
 ]
